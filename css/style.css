@@ -1,0 +1,136 @@
+:root {
+    --bg-page: #fff8f2;
+    --bg-surface: #ffffff;
+    --bg-muted: #f8f9fa;
+    --color-primary: #f95716;
+    --color-primary-hover: #ea580c;
+    --color-accent: #f59e0b;
+    --text-main: #1f2937;
+    --text-secondary: #4b5563;
+    --text-muted: #6c757d;
+    --border-color: #e5e7eb;
+}
+
+
+body {
+    background-color: var(--bg-page);
+    font-family: 'Inter', sans-serif;
+}
+
+/*----------- START NAVBAR SECTION ------ */
+.brand-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: var(--color-primary);
+}
+
+.subtitle-text {
+    font-size: 0.75rem;
+}
+
+.nav-icon-link {
+    color: var(--text-secondary);
+}
+
+.nav-icon-link:hover {
+    color: var(--color-primary);
+}
+
+.profile-avatar {
+    width: 2.625rem;
+    height: 2.625rem;
+    object-fit: cover;
+    border: .125rem solid var(--color-accent);
+}
+
+.navbar-toggler .open-icon,
+.navbar-toggler .close-icon {
+    font-size: 1.125rem;
+    transition: color 200ms ease;
+}
+
+.navbar-toggler:hover,
+.navbar-toggler:hover .open-icon,
+.navbar-toggler:hover .close-icon {
+    color: var(--color-primary);
+}
+
+.navbar-toggler .close-icon {
+    display: none;
+}
+
+/* ------ END NAVBAR SECTION ------- */
+
+.photo {
+    min-height: 320px;
+    background-color: var(--color-primary);
+    background-size: cover;
+    background-position: center;
+}
+
+.bg-cream {
+    background-color: var(--bg-page);
+}
+
+.btn-orange {
+    background: linear-gradient(90deg, #f95716 0%, #ef4444 100%);
+    color: #fff;
+}
+
+.btn-orange:hover {
+    color: #fff;
+    opacity: 0.92;
+}
+
+.nav-tabs .nav-link {
+    color: #6c757d;
+    border: none;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--color-primary);
+    border-bottom-color: var(--color-primary);
+    background: transparent;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.item:last-child,
+.bullet:last-child {
+    margin-bottom: 0;
+}
+
+.num {
+    flex: none;
+    width: 22px;
+    height: 22px;
+    display: grid;
+    place-items: center;
+    background: var(--color-primary);
+    color: #fff;
+    border-radius: 50%;
+    font-size: 0.7rem;
+    font-weight: 700;
+}
+
+.bullet {
+    margin-bottom: 8px;
+}
+
+.tab-content {
+    max-height: 260px;
+    overflow-y: auto;
+}
+
+.details-col,
+.tab-content {
+    scrollbar-width: thin;
+    scrollbar-color: #fcc9bd #fff0ea;
+}
+
